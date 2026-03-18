@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Laundary_MAnagement_System/Laundary_MAnagement_System.vcxproj" />
+</Solution>
